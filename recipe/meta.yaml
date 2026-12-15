@@ -3,7 +3,7 @@
 
 package:
   name: r-quantmod
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ed2a56c96cd3acdb2f4fa27ac9f7177dfb40adaad125bba819c2b26cff636c71
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
